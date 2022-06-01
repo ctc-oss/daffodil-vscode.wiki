@@ -1,11 +1,15 @@
 Now that the Apache Daffodil VS Code Extension version 1.0.0 has been released and published to the Microsoft® VS Code Marketplace, it is time to consider features and improvements for the next releases.
 
+***
+
 ## Important ideas on the future of the Apache Daffodil VS Code Extension
 
 While v1.0.0 focused on the schema and the XML infoset, the theme of the next version will place additional emphasis on the input data.
 The input data could be any kind of file, so having a robust hex editing capability is important.
 It is also important to have the ability to set breakpoints not only in the schema, but also in the data, and allow for manipulating the data and watch it affect the parse.  In other words, what happens to the parse when I change the data in some way.
 While stepping through the debugger, the schema, the XML infoset, and the data views need to all be kept in sync.
+
+***
 
 ## Desired Features of the Input Data Editor
 
@@ -108,6 +112,8 @@ In this section a “block” is defined as a range that has been selected by th
 **7.12 The data editor should support applying a bit mask to an individual byte.**  The editor may provide function to apply a mask to a byte at a position in the file.
 
 **7.13 The data editor should support applying a bit mask to a block of bytes.**  The editor may provide function to apply a mask to a selection of bytes in the file.
+
+***
 
 ## Release Plan (Proposed)
 
