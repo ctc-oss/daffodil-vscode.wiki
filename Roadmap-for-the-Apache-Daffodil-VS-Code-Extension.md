@@ -109,3 +109,23 @@ In this section a “block” is defined as a range that has been selected by th
 
 **7.13 The data editor should support applying a bit mask to a block of bytes.**  The editor may provide function to apply a mask to a selection of bytes in the file.
 
+## Release Plan (Proposed)
+
+The goal is to get these VS Code extension capabilities released, and published to the Marketplace, by 4Q2022.
+
+The table below should be updated as new releases come out, or the themes/emphasis of a release change.
+
+Of course this is all highly subject to change based on what the user community needs, and what community developers choose to work on.
+
+The release numbering is also subject to change.
+
+| Release | Description |
+| :------ | :---------- |
+| 1.3.0 - Target: June, 2022 | UI wireframes showing a vision of the data editor has been posted for discussion and feedback. The main editing viewport now has support for the delete and insert editing primitives in addition to overwrite. Support for multiple viewports, being able to undo and redo changes, cut and paste, and file saving are implemented. |
+| 1.4.0 - Target: July, 2022 | Search and replace is implemented. Wireframe adjustments based on feedback have been made. |
+| 1.5.0 - Target: July, 2022 | Editing is permitted in any of several viewports. Each viewport is capable of displaying data in different formats (e.g, binary, hex, ascii, big and little endian integers). Support for a properties view component. |
+| 1.6.0 - Target: August, 2022 | Support for transformations of a byte range and checkpoints. |
+| 1.7.0 - Target: August, 2022 | Initial DFDL Debugger integration and DFDL language support. |
+| 1.8.0 - Target: September, 2022 | Breakpoints can be set at data offsets and debugging can start and stop at specified offsets. |
+| 1.9.0 - Target: October, 2022 | Test coverage, user testing, packaging, documentation, CI release process, 2.0.0 release candidates / technical previews. |
+| 2.0.0 - Target: November, 2022 | Outstanding blockers are done, documentation published, release vote is approved, version 2.0.0 released and the extension is published to the marketplace. |
