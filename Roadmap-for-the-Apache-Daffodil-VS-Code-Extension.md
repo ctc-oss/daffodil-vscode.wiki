@@ -115,6 +115,20 @@ In this section a “block” is defined as a range that has been selected by th
 
 ***
 
+## UI Mockups
+
+### Initial UI wireframes
+
+![Schema Editor](https://user-images.githubusercontent.com/2205472/171438468-10790fee-6bbf-4009-be6a-aa38972027d4.png)
+![Live Infoset](https://user-images.githubusercontent.com/2205472/171438488-d822318c-2a4e-4236-830f-42531af804d8.png)
+![Data Editor](https://user-images.githubusercontent.com/2205472/171438502-c63b53f4-0db2-4e8e-b492-15cd151dc2dd.png)
+
+### Initial UI mockup in VS Code
+
+<img width="1904" alt="DFDL-hex-mockup" src="https://user-images.githubusercontent.com/2205472/171438710-72b44304-86fb-445d-8fe9-36911f15a7f5.png">
+
+***
+
 ## Release Plan (Proposed)
 
 The goal is to get these VS Code extension capabilities released, and published to the Marketplace, by 4Q2022.
