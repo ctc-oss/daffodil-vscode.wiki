@@ -13,7 +13,7 @@ While stepping through the debugger, the schema, the XML infoset, and the data v
 
 ## Desired Features of the Input Data Editor
 
-For organizational purposes, the desired features are broken into 8 functional areas.
+For organizational purposes, the desired features are broken down into 8 functional areas.
 
 ### 1. File Type Support (FTS)
 
