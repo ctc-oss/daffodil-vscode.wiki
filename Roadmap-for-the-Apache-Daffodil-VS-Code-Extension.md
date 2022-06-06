@@ -117,7 +117,7 @@ In this section a “block” is defined as a range that has been selected by th
 
 **8.1 All external files needed by the TDML file shall be incorporated as relative paths into the TDML file.**
 
-**8.2 Test Data Markup Language features shall be as modular as possible.**.  Modularization allows for their future removal from the DFDL extension’s repository and addition to a library that can be shared by the DFDL repository.
+**8.2 Test Data Markup Language features shall be as modular as possible.**  Modularization allows for their future removal from the DFDL extension’s repository and addition to a library that can be shared by the DFDL repository.
 
 **8.3 Test Data Markup Language features shall be written in Scala and shall read/write XML by using XML bindings (e.g., Jaxb/scalaxb).**
 
